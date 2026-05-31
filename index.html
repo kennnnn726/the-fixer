@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Fixer</title>
+  <script defer src="https://cdn.tailwindcss.com"></script>
+  <script>
+    window.tailwind = window.tailwind || {};
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            core: "#76ff5d",
+            void: "#05080d",
+            panel: "rgba(3, 9, 14, 0.76)"
+          },
+          boxShadow: {
+            core: "0 0 28px rgba(46, 255, 75, 0.16)",
+            button: "0 0 24px rgba(29, 255, 87, 0.28)"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen bg-void text-slate-100 antialiased">
+  <main class="mx-auto w-[min(1180px,calc(100vw-28px))] py-[18px]">
+    <section class="flex min-h-[82px] flex-col gap-4 rounded-t-lg border border-core/25 bg-panel p-4 shadow-core md:flex-row md:items-center md:justify-between" aria-label="Game interface">
+      <div>
+        <p class="mb-1 text-xs uppercase text-core">The Core // Sector 7F</p>
+        <h1 class="text-[clamp(1.75rem,4vw,3rem)] font-black leading-none text-white drop-shadow-[0_0_14px_rgba(118,255,93,0.45)]">The Fixer</h1>
+      </div>
+      <div class="grid w-full grid-cols-2 gap-2 md:w-[620px] md:grid-cols-4">
+        <div class="min-h-[54px] rounded-md border border-violet-400/35 bg-violet-950/40 px-3 py-2">
+          <span class="mb-1 block text-xs text-slate-400">Stage</span>
+          <strong id="stageText" class="block text-sm font-black text-core">1/5</strong>
+        </div>
+        <div class="min-h-[54px] rounded-md border border-violet-400/35 bg-violet-950/40 px-3 py-2">
+          <span class="mb-1 block text-xs text-slate-400">Status</span>
+          <strong id="statusText" class="block text-sm font-black text-core">LOADING</strong>
+        </div>
+        <div class="min-h-[54px] rounded-md border border-violet-400/35 bg-violet-950/40 px-3 py-2">
+          <span class="mb-1 block text-xs text-slate-400">Power</span>
+          <strong id="powerText" class="block text-sm font-black text-core">OFFLINE</strong>
+        </div>
+        <div class="min-h-[54px] rounded-md border border-violet-400/35 bg-violet-950/40 px-3 py-2">
+          <span class="mb-1 block text-xs text-slate-400">Targets</span>
+          <strong id="targetText" class="block text-sm font-black text-core">0/0</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="relative overflow-hidden border-x border-core/25 bg-black" aria-label="The Fixer play area">
+      <canvas id="game" class="block aspect-video w-full bg-void" width="960" height="540" aria-label="The Fixer game canvas"></canvas>
+      <div id="message" class="absolute inset-0 grid place-content-center justify-items-center gap-3 bg-gradient-to-b from-black/45 to-black/85 p-6 text-center">
+        <h2 class="text-[clamp(2.2rem,8vw,5.5rem)] font-black leading-none text-core drop-shadow-[0_0_20px_rgba(118,255,93,0.45)]">The Fixer</h2>
+        <p class="max-w-xl text-base leading-6 text-slate-200">Loading mission assets...</p>
+        <button id="startButton" class="min-h-[42px] rounded-md border border-core/60 bg-core px-5 font-black text-emerald-950 shadow-button transition hover:brightness-110 disabled:cursor-wait disabled:opacity-60" type="button" onclick="window.startMission && window.startMission()" disabled>Loading...</button>
+      </div>
+      <div id="dialogBox" class="absolute inset-x-4 bottom-4 z-20 hidden rounded-lg border border-core/40 bg-slate-950/90 p-4 text-left shadow-core backdrop-blur" hidden>
+        <div class="mb-2 flex items-center justify-between gap-3">
+          <strong id="dialogSpeaker" class="text-sm uppercase text-core">The Fixer</strong>
+          <button id="dialogButton" class="rounded-md border border-core/50 bg-core px-3 py-1 text-xs font-black text-emerald-950" type="button">Continue</button>
+        </div>
+        <p id="dialogText" class="max-w-4xl text-sm leading-6 text-slate-100"></p>
+      </div>
+    </section>
+
+    <section class="flex flex-wrap items-center justify-between gap-4 rounded-b-lg border border-core/25 bg-panel px-4 py-3 text-sm text-slate-300 shadow-core" aria-label="Controls">
+      <span><kbd>A</kbd><kbd>D</kbd> Move</span>
+      <span><kbd>W</kbd>/<kbd>Space</kbd> Jump</span>
+      <span><kbd>Shift</kbd> Dash</span>
+      <span><kbd>Enter</kbd> Dialog</span>
+      <span><kbd>R</kbd> Restart</span>
+    </section>
+  </main>
+  <script src="src/game.js?v=14"></script>
+</body>
+</html>

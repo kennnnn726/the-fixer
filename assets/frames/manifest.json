@@ -1,0 +1,104 @@
+{
+  "player": {
+    "idle": [
+      "assets/frames/player/idle_0.png",
+      "assets/frames/player/idle_1.png"
+    ],
+    "run": [
+      "assets/frames/player/run_0.png",
+      "assets/frames/player/run_1.png",
+      "assets/frames/player/run_2.png"
+    ],
+    "dash": [
+      "assets/frames/player/dash_0.png",
+      "assets/frames/player/dash_1.png",
+      "assets/frames/player/dash_2.png",
+      "assets/frames/player/dash_3.png"
+    ],
+    "jump": [
+      "assets/frames/player/jump_0.png",
+      "assets/frames/player/jump_1.png",
+      "assets/frames/player/jump_2.png",
+      "assets/frames/player/jump_3.png",
+      "assets/frames/player/jump_4.png"
+    ],
+    "hurt": [
+      "assets/frames/player/hurt_0.png",
+      "assets/frames/player/hurt_1.png",
+      "assets/frames/player/hurt_2.png"
+    ],
+    "death": [
+      "assets/frames/player/death_0.png",
+      "assets/frames/player/death_1.png",
+      "assets/frames/player/death_2.png",
+      "assets/frames/player/death_3.png",
+      "assets/frames/player/death_4.png"
+    ]
+  },
+  "enemies": {
+    "crawler": {
+      "normal": [
+        "assets/frames/enemies/crawler_0.png",
+        "assets/frames/enemies/crawler_1.png",
+        "assets/frames/enemies/crawler_2.png"
+      ],
+      "hurt": [
+        "assets/frames/enemies/crawler_hurt_0.png"
+      ],
+      "death": [
+        "assets/frames/enemies/crawler_death_0.png"
+      ]
+    },
+    "turret": {
+      "normal": [
+        "assets/frames/enemies/turret_0.png",
+        "assets/frames/enemies/turret_1.png",
+        "assets/frames/enemies/turret_2.png"
+      ],
+      "hurt": [
+        "assets/frames/enemies/turret_hurt_0.png"
+      ],
+      "death": [
+        "assets/frames/enemies/turret_death_0.png"
+      ]
+    },
+    "phantom": {
+      "normal": [
+        "assets/frames/enemies/phantom_0.png",
+        "assets/frames/enemies/phantom_1.png",
+        "assets/frames/enemies/phantom_2.png"
+      ],
+      "hurt": [
+        "assets/frames/enemies/phantom_hurt_0.png"
+      ],
+      "death": [
+        "assets/frames/enemies/phantom_death_0.png"
+      ]
+    },
+    "drone": {
+      "normal": [
+        "assets/frames/enemies/drone_0.png",
+        "assets/frames/enemies/drone_1.png",
+        "assets/frames/enemies/drone_2.png"
+      ],
+      "hurt": [
+        "assets/frames/enemies/drone_hurt_0.png"
+      ],
+      "death": [
+        "assets/frames/enemies/drone_death_0.png"
+      ]
+    },
+    "trash": {
+      "normal": [
+        "assets/frames/enemies/trash_0.png",
+        "assets/frames/enemies/trash_1.png"
+      ],
+      "hurt": [
+        "assets/frames/enemies/trash_hurt_0.png"
+      ],
+      "death": [
+        "assets/frames/enemies/trash_death_0.png"
+      ]
+    }
+  }
+}

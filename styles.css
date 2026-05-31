@@ -1,0 +1,59 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 50% 12%, rgba(74, 255, 92, 0.13), transparent 32rem),
+    linear-gradient(145deg, #05080d 0%, #08121a 48%, #11071d 100%);
+}
+
+canvas {
+  image-rendering: pixelated;
+}
+
+.hidden,
+[hidden] {
+  display: none !important;
+}
+
+#message {
+  z-index: 10;
+}
+
+#startButton {
+  min-height: 42px;
+  border: 1px solid rgba(118, 255, 93, 0.6);
+  border-radius: 6px;
+  background: #76ff5d;
+  color: #052e16;
+  cursor: pointer;
+  box-shadow: 0 0 24px rgba(29, 255, 87, 0.28);
+}
+
+#startButton:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+kbd {
+  display: inline-grid;
+  min-width: 28px;
+  min-height: 24px;
+  place-items: center;
+  margin-right: 4px;
+  padding: 2px 7px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
